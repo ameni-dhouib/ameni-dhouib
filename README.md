@@ -7,7 +7,7 @@ for industrial IoT, as well as the web and VR software around them.
 - 🔭 Currently working on: AI for condition monitoring of industrial machines
 - 🌱 Learning: deep learning for time series, semantic web (RDF/SPARQL, SOSA/SSN), LLM applications
 - 🤝 Open to: international project-based collaborations in applied AI and engineering
-- 📫 Contact: [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · adhouib02@gmail.com
+- 📫 Contact: [LinkedIn](https://www.linkedin.com/in/ameni-dhouib-10a6b52a2/) · adhouib02@gmail.com
 
 ### Featured projects
 
